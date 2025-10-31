@@ -1,0 +1,28 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ / IDE
+.idea/
+*.iws
+*.ipr
+
+# Logs, temp
+logs/
+*.log
+tmp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
