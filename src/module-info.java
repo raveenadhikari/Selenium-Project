@@ -9,4 +9,6 @@ module Introduction {
 	requires org.seleniumhq.selenium.firefox_driver;
 	requires org.seleniumhq.selenium.edge_driver;
 	requires org.seleniumhq.selenium.api;
+	requires org.testng;
+	requires org.seleniumhq.selenium.support;
 }

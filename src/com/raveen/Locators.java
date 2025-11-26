@@ -26,7 +26,7 @@ public class Locators {
 		
 		driver.findElement(By.linkText("Forgot your password?")).click();
 		
-		Thread.sleep(1000);
+		Thread.sleep(1000); //application should wait untill the animation is over. 
 			
 		driver.findElement(By.xpath("//input[@placeholder='Name']")).sendKeys("Raveen");
 		driver.findElement(By.xpath("//input[@placeholder='Email']")).sendKeys("raveen@email.com");
@@ -37,11 +37,12 @@ public class Locators {
 		
 		driver.findElement(By.cssSelector(".go-to-login-btn")).click();
 		
-		Thread.sleep(1000);
+		Thread.sleep(1000); 
 		
 		driver.findElement(By.id("inputUsername")).sendKeys("Raveen");
 		driver.findElement(By.name("inputPassword")).sendKeys("rahulshettyacademy");
-		driver.findElement(By.id("chkbocOne")).click();
+		driver.findElement(By.id("chkboxOne")).click();
+		driver.findElement(By.id("chkboxTwo")).click();
 		driver.findElement(By.cssSelector(".signInBtn")).click();
 
 	}
